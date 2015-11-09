@@ -5,7 +5,7 @@ These questions are *often* asked in #loseit.  Only frequently asked things belo
   A: Eat less than you burn.  *That's it!*
 
 * Q: **Actually, the body is more complicated than that...**  
-  A: 1) Not a question.  2) The body obeys [the first law of thermodynamics](https://en.wikipedia.org/wiki/First_law_of_thermodynamics), so if you put in less energy than you use, the remainder has to come from *somewhere*, which is exactly why fat exists.  **All** successful weight loss involves intentionally creating a deficit.
+  A: 1) Not a question.  2) The body obeys [the first law of thermodynamics](https://en.wikipedia.org/wiki/First_law_of_thermodynamics), so if you put in less energy than you use, the remainder has to come from *somewhere*, which is exactly why fat exists.  **All** successful weight loss involves creating a deficit.
 
 * Q: **How do I know how much I burn?**  
   A: Calculate your [Total Daily Energy Expenditure](loseitirc.github.io/tdeecalc/), which estimates how much energy you burn on a typical day.
