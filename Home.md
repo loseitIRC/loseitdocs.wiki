@@ -1,0 +1,3 @@
+Welcome to the loseitdocs wiki!
+
+Not much here for the moment...
