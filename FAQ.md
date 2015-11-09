@@ -2,7 +2,7 @@
 These questions are *often* asked in #loseit.  Only frequently asked things belong here.
 
 * Q: **How do I lose weight?**  
-  A: Eat less than you burn.  *That's it!*
+  A: Eat fewer calories than you burn.  *That's it!*
 
 * Q: **Actually, the body is more complicated than that...**  
   A: 1) Not a question.  2) The body obeys [the first law of thermodynamics](https://en.wikipedia.org/wiki/First_law_of_thermodynamics), so if you put in less energy than you use, the remainder has to come from *somewhere*, which is exactly why fat exists.  **All** successful weight loss involves creating a deficit.
