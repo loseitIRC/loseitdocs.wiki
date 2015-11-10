@@ -8,7 +8,7 @@ These questions are *often* asked in #loseit.  Only frequently asked things belo
   A: 1) Not a question.  2) The body obeys [the first law of thermodynamics](https://en.wikipedia.org/wiki/First_law_of_thermodynamics), so if you put in less energy than you use, the remainder has to come from *somewhere*, which is exactly why fat exists.  **All** successful weight loss involves creating a deficit.
 
 * Q: **How do I know how much I burn?**  
-  A: Calculate your [Total Daily Energy Expenditure](loseitirc.github.io/tdeecalc/), which estimates how much energy you burn on a typical day.
+  A: Calculate your [Total Daily Energy Expenditure (TDEE)](loseitirc.github.io/tdeecalc/), which estimates how much energy you burn on a typical day.
 
 * Q: **How do I know how much I am eating?**  
   A: Track your intake using a tracking system like [MyFitnessPal](http://www.myfitnesspal.com) and a [food scale](http://www.amazon.com/Scales-Measuring-Tools-Cooks-Gadgets/b?ie=UTF8&node=289787) to accurately measure what you're eating.  Many restaurants post nutritional information online, and for recipes, add up the calories in the ingredients and divide by number of servings.  When in doubt about the calorie content, overestimate!
