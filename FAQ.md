@@ -17,7 +17,7 @@ These questions are *often* asked in #loseit.  Only frequently asked things belo
   A: If you ignore the effect of exercise on your TDEE, **at worst** you will lose weight too fast!  (The horror!)  Try it without accounting for exercise at all, and if you lose faster than you want, you can adjust your intake until you hit the rate you want.  *You can't outrun a bad diet*
 
 * Q: **What is the minimum amount I should eat?**  
-  A: There isn't much medical reason for a minimum.  However, if you start out trying to make a massive change in your intake, you are very likely to burn out and abandon your plan.  Make changes you can maintain for a long time, and adjust as you go.
+  A: There isn't much [medical reason](http://www.ncbi.nlm.nih.gov/pubmed/23935313) for a minimum.  However, if you start out trying to make a massive change in your intake, you are very likely to burn out and abandon your plan.  Make changes you can maintain for a long time, and adjust as you go.  If you plan a *very* large deficit, you are encouraged to seek input from your physician.
 
 * Q: **What should I eat?**  
   A: Whatever fits your calorie budget.  You'll have to do some experimenting to find what you like best. Good suggestions are veggies, lean proteins, and fats in moderation.
