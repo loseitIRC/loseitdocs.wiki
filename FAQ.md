@@ -17,7 +17,7 @@ These questions are *often* asked in #loseit.  Only frequently asked things belo
   A: There isn't much [medical reason](http://www.ncbi.nlm.nih.gov/pubmed/23935313) for a minimum.  However, if you start out trying to make a massive change in your intake, you are very likely to burn out and abandon your plan.  Make changes you can maintain for a long time, and adjust as you go.  If you plan a *very* large deficit, you are encouraged to seek input from your physician.
 
 * Q: **What should I eat?**  
-  A: Whatever fits your calorie budget.  *Specific foods* aren't the problem, your *eating habits* are.  You'll have to do some experimenting to find what you like best. Suggestions for filling foods are veggies, lean proteins, and fats in moderation.  Ask in \#loseit if you need ideas!
+  A: Whatever fits your [[calorie budget|Calorie content of food]].  *Specific foods* aren't the problem, your *eating habits* are.  You'll have to do some experimenting to find what you like best. Suggestions for filling foods are veggies, lean proteins, and fats in moderation.  Ask in \#loseit if you need ideas!
 
 * Q: **Will I have / How do I prevent loose skin?**  
   A: [It's hard to predict](http://www.upmc.com/Services/life-after-weight-loss/Documents/the-bariatric-patient-guide.pdf), depending largely on how much you have to lose, and there isn't a whole lot you can do about it during the weight loss process itself.  You should focus on losing the weight first, and if you *do* have loose skin, deal with it (i.e. removal surgery) if/when it becomes a problem.  No sense in worrying about a problem you're not sure you have.  Further reading:
