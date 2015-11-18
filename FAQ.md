@@ -1,5 +1,5 @@
 ### Frequently Asked Questions ###
-These questions are *often* asked in #loseit.  Only frequently asked things belong here.
+These questions are *often* asked in #loseit.  Only frequently asked things belong here.  If you're not sure, *it doesn't belong here.*
 
 * Q: **How do I lose weight?**  
   A: Eat fewer calories than you burn.  *[[That's it! | Beyond calories in, calories out]]*
