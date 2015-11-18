@@ -23,3 +23,8 @@ These questions are *often* asked in #loseit.  Only frequently asked things belo
   A: [It's hard to predict](http://www.upmc.com/Services/life-after-weight-loss/Documents/the-bariatric-patient-guide.pdf), depending largely on how much you have to lose, and there isn't a whole lot you can do about it during the weight loss process itself.  You should focus on losing the weight first, and if you *do* have loose skin, deal with it (i.e. removal surgery) if/when it becomes a problem.  No sense in worrying about a problem you're not sure you have.  Further reading:
 [\[1\]](https://gupea.ub.gu.se/bitstream/2077/36740/3/gupea_2077_36740_3.pdf)
 [\[2\]](http://www.obesityaction.org/educational-resources/resource-articles-2/weight-loss-surgery/will-i-need-reconstructive-plastic-surgery-after-weight-loss)
+
+For even more information, check out the other pages on this wiki, and these links:
+* [The /r/loseit FAQ](https://www.reddit.com/r/loseit/wiki/faq)
+* [Beginner's health and fitness guide (the /fit/ sticky)](http://liamrosen.com/fitness.html)
+* [Harsh's Worksheet](http://4chanfit.wikia.com/wiki/Harsh%27s_Worksheet_(WIP))
