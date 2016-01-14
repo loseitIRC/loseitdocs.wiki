@@ -14,7 +14,7 @@ These questions are *often* asked in #loseit.  Only frequently asked things belo
   A: If you exercise, but eat based on your sedentary TDEE, **at worst** you will lose weight too fast!  (The horror!)  Try it without accounting for exercise at all, and if you lose faster than you want, you can adjust your intake until you hit the rate you want.  *You can't outrun a bad diet*
 
 * Q: **What is the minimum amount I should eat?**  
-  A: There isn't much medical reasonfor a minimum. [\[1\]](http://www.ncbi.nlm.nih.gov/pubmed/23935313) [\[2\]](http://www.ncbi.nlm.nih.gov/pubmed/16988070)  However, if you start out trying to make a massive change in your intake, you are very likely to burn out and abandon your plan.  Make changes you can maintain for a long time, and adjust as you go.  If you plan a *very* large deficit, you are encouraged to seek input from your physician.
+  A: There isn't much medical reason for a minimum. [\[1\]](http://www.ncbi.nlm.nih.gov/pubmed/23935313) [\[2\]](http://www.ncbi.nlm.nih.gov/pubmed/16988070)  However, if you start out trying to make a massive change in your intake, you are very likely to burn out and abandon your plan.  Make changes you can maintain for a long time, and adjust as you go.  If you plan a *very* large deficit, you are encouraged to seek input from your physician.
 
 * Q: **What should I eat?**  
   A: Whatever fits your [[calorie budget|Calorie content of food]].  *Specific foods* aren't the problem, your *eating habits* are.  You'll have to do some experimenting to find what you like best. Suggestions for filling foods are veggies, lean proteins, and fats in moderation.  Ask in \#loseit if you need ideas!
