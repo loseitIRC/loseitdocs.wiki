@@ -1,0 +1,7 @@
+* Any scale should suffice for your daily weigh-ins, as long as it gives the same value for repeated measurements.  Step on it a few times in a row, and if the reading fluctuates by more than 0.5 lb, you should consider getting a more consistent scale.
+
+* For consistency's sake, it is best to weigh in the morning after using the bathroom and before eating, completely naked.  This minimizes measurement noise due to retained water, fecal matter, and stomach contents.  Even with this, it is not unusual to see fluctuations of 1-2 lbs from day to day.  
+
+* Many people prefer to weigh only once a week, and it is recommended you weigh at least this often, as [self-monitoring is a crucial feedback element in the weight loss process](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268700/) If you plan to weigh on a daily basis, you should use some sort of weighted average like [TrendWeight](https://trendweight.com/) ([you do **not** need a wifi scale to participate](https://trendweight.com/help/), just a free FitBit account).  Using a weighted average to calculate a weight *trend* minimizes the impact of noise, and helps preserve your sanity. 
+
+* If you're the DIY type who likes to maintain your own data, [the weighted average used by TrendWeight et al.](https://www.fourmilab.ch/hackdiet/www/subsection1_4_1_0_1.html#SECTION0410100000000000000) is simple to implement.
